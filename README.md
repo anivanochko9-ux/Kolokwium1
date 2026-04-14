@@ -9,3 +9,6 @@
 -  git push -u origin main
 -  git config user.name "TwojLogin"
 -  git config user.email "anivanochko9@gmail.com"
+- git add .
+- git commit -m "zadanie 1"
+-  git push -u origin main
