@@ -27,3 +27,9 @@
 - git add README.md
 - git commit -m "zadanie 2"
 -  git push -u origin AI
+----------------------------------------
+## zadanie 3
+
+![dodalem ](d:\kolokwium1\Zrzut ekranu 2026-04-14 180104.png)
+![dodalem](d:\kolokwium1\Zrzut ekranu 2026-04-14 180548.png)
+![dodalem](d:\kolokwium1\Zrzut ekranu 2026-04-14 180610.png)
