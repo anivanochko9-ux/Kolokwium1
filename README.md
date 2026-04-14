@@ -1,0 +1,11 @@
+# zadanie 1
+-  printf "protocol=https\nhost=github.com\n" | git credential-manager erase
+- git status
+-  git init -b main
+-  git add README.md
+-  git commit -m "first commit"
+-  git remote add origin https://github.com/anivanochko9-ux/Kolokwium1.git
+- git log
+-  git push -u origin main
+-  git config user.name "TwojLogin"
+-  git config user.email "anivanochko9@gmail.com"
